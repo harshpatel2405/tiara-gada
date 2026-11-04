@@ -58,3 +58,11 @@ Declaration Of Array
         
         II. provide values afterwards
             int arr[5]; 
+
+1. print odd array elements 
+2. print multiplication of even elements 
+
+1. Find the smallest array element 
+2. Find the sum of smallest and largest element
+3. Find if the smallest number is odd..
+3. Find if the largest number is even..
