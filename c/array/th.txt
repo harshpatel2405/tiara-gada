@@ -66,3 +66,62 @@ Declaration Of Array
 2. Find the sum of smallest and largest element
 3. Find if the smallest number is odd..
 3. Find if the largest number is even..
+
+<===================================================================>
+1. Declare an integer array of size 5 and initialize it with values.
+2. Take 5 elements from the user and display them.
+3. Take 10 elements from the user and print them in the same order.
+4. Print all array elements using a for loop.
+5. Print all array elements using a while loop.
+6. Print all array elements in reverse order.
+7. Find the sum of all elements in an array.
+8. Find the average of array elements.
+9. Find the largest element in an array.
+10. Find the smallest element in an array.
+11. Count the total number of elements entered by the user.
+12. Count how many elements are even.
+13. Count how many elements are odd.
+14. Print only even elements.
+15. Print only odd elements.
+16. Find the sum of even elements.
+17. Find the sum of odd elements.
+18. Count positive, negative, and zero elements.
+19. Copy all elements of one array into another array.
+20. Display elements at even and odd indexes separately.
+
+1. Find the second-largest element in an array.
+2. Find the second-smallest element in an array.
+3. Find the third-largest element in an array.
+4. Find the difference between the largest and smallest elements.  Y
+5. Find the index of the largest element.                          Y
+6. Find the index of the smallest element.                         Y
+7. Search for an element in an array using Linear Search.          Y
+8. Count how many times a given element appears.                   Y
+9. Check whether an array contains a particular element.           Y
+10. Print elements present at odd indexes.                         Y
+11. Print elements present at even indexes.                        Y
+12. Swap the first and last elements.                      
+13. Swap elements at two user-given indexes.                       Y
+14. Reverse an array without using another array.
+15. Check whether an array is a palindrome.
+16. Check whether an array is sorted in ascending order.
+17. Check whether an array is sorted in descending order.          Y
+18. Print elements divisible by both 3 and 5.                      Y
+19. Find the product of all array elements.                        Y
+20. Find the sum of elements at even indexes and odd indexes separately.  Y
+
+1. Insert an element at the beginning of an array.
+2. Insert an element at the end of an array.
+3. Insert an element at a specific position.
+4. Delete an element from the beginning.
+5. Delete an element from the end.
+6. Delete an element from a specific position.
+7. Delete a particular value from an array.
+8. Shift all elements one position to the left.
+9. Shift all elements one position to the right.
+10. Rotate an array one position to the left.
+11. Rotate an array one position to the right.
+12. Rotate an array by K positions to the left.
+13. Rotate an array by K positions to the right.
+14. Merge two arrays into a third array.
+15. Merge two arrays in ascending order.
