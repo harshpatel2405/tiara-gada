@@ -89,10 +89,10 @@ Declaration Of Array
 19. Copy all elements of one array into another array.
 20. Display elements at even and odd indexes separately.
 
-1. Find the second-largest element in an array.
 2. Find the second-smallest element in an array.
 3. Find the third-largest element in an array.
 4. Find the difference between the largest and smallest elements.  Y
+1. Find the second-largest element in an array.
 5. Find the index of the largest element.                          Y
 6. Find the index of the smallest element.                         Y
 7. Search for an element in an array using Linear Search.          Y
