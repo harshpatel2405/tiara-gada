@@ -1,0 +1,48 @@
+Character Array 
+---------------
+int arr[40];
+char arr[40]; /// Character Array 
+
+String -- sequence of Characters
+Character Array -- String 
+
+random String 
+name 
+address
+department 
+
+printf("Enter arr[0] : ");
+scanf("%d",&arr[0]);
+scanf("%d",&arr[1]);
+scanf("%d",&arr[2]);
+scanf("%d",&arr[3]);
+scanf("%d",&arr[4]);
+
+
+String -- %s
+char str[30];
+scanf("%s", str);
+
+str = &str[0];
+
+how does %s identify that string has been completed at a certain character
+
+every string ends with '\0' - null character 
+
+Harsh -> Harsh\0
+
+'h','a','r','s','h','\0'
+
+
+
+String Functions 
+----------------
+1. Length      -- strlen() -- returns length of the string 
+2. Upper       -- strupr() -- converts string into uppercase 
+3. lower       -- strlwr() -- converts string into lowercase
+4. concatenate -- strcat() -- concatenates data of string2 into string1
+5. copy        -- strcpy() -- copies data from string1 into string2
+6. Reverse     -- strrev() -- Reverses the string 
+7. Compare     -- strcmp() -- returns the result for two string are same or not (0 - same , !0 - not same)
+
+String function + traditional logic 
