@@ -1,0 +1,40 @@
+Function
+--------
+a block of code 
+User-defined Function
+
+maintain the code and modularity
+
+
+11 - yes (logic)
+12 - no (logic)
+
+
+10 numbers -- 10 times 
+
+make a function named checkPrime
+and call it 10 times ..
+
+1. Function Declaration / prototype / signature
+2. Function Definition / logic
+3. Function Calling
+
+
+arguments , return type
+input       output
+
+1. without arguments , without return type
+2. with arguments , without return type
+3. without arguments , with return type
+4. with arguments , with return type
+
+void -- nothing 
+
+// Definition
+returnType functionName(arg1, arg2 , arg3)
+{
+    // logic 
+}
+
+// calling
+functionName(value1,value2, value3); 
