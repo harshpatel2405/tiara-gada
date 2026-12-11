@@ -1,7 +1,7 @@
 Function
 --------
 a block of code 
-User-defined Function
+User-defined Function (UDF)
 
 maintain the code and modularity
 
@@ -15,9 +15,9 @@ maintain the code and modularity
 make a function named checkPrime
 and call it 10 times ..
 
-1. Function Declaration / prototype / signature
-2. Function Definition / logic
-3. Function Calling
+1. Function Declaration / prototype / signature -- above main function
+2. Function Definition / logic                  -- below main function / above main function
+3. Function Calling                             -- inside main function / inside some other UDF
 
 
 arguments , return type
@@ -31,10 +31,10 @@ input       output
 void -- nothing 
 
 // Definition
-returnType functionName(arg1, arg2 , arg3)
+returnType functionName(arg1, arg2 , arg3) -- formal parameters
 {
     // logic 
 }
 
 // calling
-functionName(value1,value2, value3); 
+functionName(value1,value2, value3); --  actual parmeters
