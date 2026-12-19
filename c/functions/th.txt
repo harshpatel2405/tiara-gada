@@ -25,6 +25,10 @@ input       output
 
 1. without arguments , without return type
 2. with arguments , without return type
+    -> arguments (value) will be passed to the function , 
+    -> arg passed during calling -- actual parmeters
+    --> args received in definition -- formal parmeters
+
 3. without arguments , with return type
 4. with arguments , with return type
 
@@ -38,3 +42,14 @@ returnType functionName(arg1, arg2 , arg3) -- formal parameters
 
 // calling
 functionName(value1,value2, value3); --  actual parmeters
+
+
+block scope 
+
+{
+    int a;
+
+
+} // * block 
+
+printf("A: %d", a);
